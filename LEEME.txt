@@ -1,0 +1,13 @@
+MAQUETA v4 PORTABLE — Buscador de Funcionarios (IEP)
+====================================================
+
+Cómo abrir en cualquier computadora (Windows, Mac o Linux):
+  1. Mantener juntos `organigrama_interactivo_v4.html` y la carpeta `datos_v4/`.
+  2. Hacer doble clic en `organigrama_interactivo_v4.html` (abre en Chrome, Edge, Safari o Firefox).
+  3. No requiere servidor, Python, instalación ni internet.
+
+Nota:
+  - Esta es una maqueta de diseño sobre un lote representativo de 27 instituciones clave.
+  - En el Ministerio de Salud (MINSA) demuestra la Capa 1 (ROF oficial 2002, 2005 y 2017): desplegable izquierdo por cajita («Nuevo / Antes… / Vigente»), lista plegable de órganos desaparecidos, notas explícitas para órganos sin titular en El Peruano y personal activo en planilla PTE (CAS vs. DL 276, excluyendo pensionistas).
+  - En 10 entidades multisectoriales (MML, JNJ, OECE, SUSALUD, GORE Arequipa, GORE La Libertad, MEF, MINEDU, Contraloría General e INDECOPI) demuestra la Capa 2 (sin ROF cargado, reconstruido desde Planilla PTE 2013–2025 con blindaje FP-1..FP-7): etiquetas blindadas de continuidad/convergencia de personal PTE, unidades menores plegables, oficinas sin actividad reciente y desglose por régimen laboral (DL 276, DL 728, CAS, Servir, excluyendo pensionistas).
+  - Los datos de personas se cargan bajo demanda al hacer clic en cualquier nombre.
